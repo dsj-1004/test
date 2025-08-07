@@ -1,0 +1,3 @@
+groq # LLM api
+python-dotenv # api key 관리
+jupyter
